@@ -8,18 +8,15 @@ export default function OnboardingScreen({ navigation }) {
       <ScrollView contentContainerStyle={{flexGrow: 1}}>
 
         <View style={{height: 390, alignItems:'center', justifyContent:'flex-end', paddingTop: 30}}>
-            <Image source={Doctor} style={{width: '90%', height: 340, }}
-              
-              
-              resizeMode="contain"
-            />
+            <Image source={Doctor} style={{width: '90%', height: 340,}}  resizeMode="contain"  />
+
         </View>
 
         <View style={{flexGrow: 1, minHeight: 350,alignItems: 'center',paddingTop: 36,paddingBottom: 32,
     backgroundColor: '#fff', borderTopLeftRadius: 28, borderTopRightRadius: 28, paddingHorizontal: 24,}}>
 
           <Text style={{fontSize: 30,  fontWeight: '700',color: '#171717',}}>More Comfortable Chat</Text>
-  
+
           <Text style={{fontSize: 30,  fontWeight: '700',color: '#171717',}}>with the doctor</Text>
 
           <Text style={{color:'black',fontSize:15}}>
@@ -30,12 +27,8 @@ export default function OnboardingScreen({ navigation }) {
           <View style={{maxWidth: 320, marginTop: 18, textAlign: 'center', color: '#777',lineHeight: 22,}}>
 
             <View style={{width:8, height:8,borderRadius:4,backgroundColor:'red',}} />
-         
+
           </View>
-
-
-
-
 
 
 

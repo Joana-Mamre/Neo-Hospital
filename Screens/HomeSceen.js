@@ -1,5 +1,5 @@
 
-import { StyleSheet, Text, View, Button, TouchableOpacity } from 'react-native';
+import { StyleSheet, Text, TextInput, View, Button, TouchableOpacity } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 export default function HomeScreen({ navigation }) {
   return (
@@ -68,9 +68,12 @@ export default function HomeScreen({ navigation }) {
       </View>
 
 
-
-
-
+        <View style={{flexDirection:'row',display:'flex', width:'100%'}} >
+        <View  style={{flexDirection:'row',alignItems:'center',justifyContent:'space-evenly',borderColor:'green',padding:10,flex:1,paddingHorizontal:12, borderWidth:3 ,borderRadius:12,paddingVertical:10}} >
+          <Ionicons  name="search-outline" size={25} color="red" style={{}}/>
+          <TextInput  placeholder="search doctors test results and me... "style={{textAlign:'left',fontSize:15,flex:1}}></TextInput>
+        </View>
+      </View>
 
 
 
